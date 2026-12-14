@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>About — Abdullah Lababidi | THEABDOINC</title>
+  <meta name="description" content="About Abdullah Lababidi — 3D artist, Blender specialist, digital artist and video producer at THEABDOINC.">
+  <meta name="keywords" content="Abdullah Lababidi, THEABDOINC, 3D Artist, Blender, Video Production">
+  <meta name="theme-color" content="#08090B">
+
+  <link rel="icon" type="image/jpeg" href="assets/logo/theabdoinc%20logo.jpg">
+  <link rel="shortcut icon" type="image/jpeg" href="assets/logo/theabdoinc%20logo.jpg">
+  <link rel="apple-touch-icon" href="assets/logo/theabdoinc%20logo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <style>
+    html, body {
+      touch-action: pan-x pan-y;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+    @media (max-width: 768px) {
+      .wrap.about, .wrap.skills {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 1.5rem !important;
+      }
+    }
+  </style>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-root="" data-page="about">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <div class="wrap ph">
+      <p class="lab">ABOUT</p>
+      <h1>The art behind the image.</h1>
+    </div>
+    <section class="sec" style="padding-top:0">
+      <div class="wrap about">
+        <div>
+          <p>I'm Abdullah Lababidi, an independent digital artist and visual creator.</p>
+          <p>My creative interests revolve around 3D art, automotive visualization, cinematic imagery, animation and video production.</p>
+        </div>
+        <div>
+          <p>I enjoy exploring the relationship between technology and artistic expression, transforming ideas into visual experiences through modeling, lighting, composition, motion and editing.</p>
+          <p>For me, every project is an opportunity to experiment, improve and create something visually distinctive.</p>
+        </div>
+      </div>
+    </section>
+    <section class="sec alt">
+      <div class="wrap skills">
+        <div class="rv">
+          <h3>3D Art</h3>
+          <ul>
+            <li>Blender</li>
+            <li>3D Modeling</li>
+            <li>Product Visualization</li>
+            <li>Lighting</li>
+            <li>Materials</li>
+            <li>Rendering</li>
+            <li>Scene Creation</li>
+          </ul>
+        </div>
+        <div class="rv">
+          <h3>Video Production</h3>
+          <ul>
+            <li>Video Editing</li>
+            <li>Cinematic Editing</li>
+            <li>Post Production</li>
+            <li>Visual Storytelling</li>
+            <li>Promotional Content</li>
+            <li>Social Media Production</li>
+          </ul>
+        </div>
+        <div class="rv">
+          <h3>Digital Art</h3>
+          <ul>
+            <li>Visual Composition</li>
+            <li>Creative Concepts</li>
+            <li>Artistic Direction</li>
+            <li>Digital Experiments</li>
+            <li>Visual Identity</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script>
+    document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
+    document.addEventListener('touchmove', function (e) {
+      if (e.scale !== undefined && e.scale !== 1) { e.preventDefault(); }
+    }, { passive: false });
+  </script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Contact — THEABDOINC | Start a Project</title>
+  <meta name="description" content="Start a project with Abdullah Lababidi — THEABDOINC 3D Art & Video Production.">
+  <meta name="keywords" content="THEABDOINC contact, Abdullah Lababidi contact, 3D artist hire, automotive CGI">
+  <meta name="theme-color" content="#08090B">
+
+  <link rel="icon" type="image/jpeg" href="assets/logo/theabdoinc%20logo.jpg">
+  <link rel="shortcut icon" type="image/jpeg" href="assets/logo/theabdoinc%20logo.jpg">
+  <link rel="apple-touch-icon" href="assets/logo/theabdoinc%20logo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <style>
+    html, body {
+      touch-action: pan-x pan-y;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+    input, select, textarea, button {
+      font-size: 16px !important;
+      max-width: 100%;
+    }
+    #contactForm {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    @media (max-width: 768px) {
+      .wrap.ct {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 2rem !important;
+      }
+      #contactForm {
+        width: 100% !important;
+      }
+      #contactForm .btn {
+        width: 100%;
+        padding: 14px;
+        cursor: pointer;
+      }
+    }
+    .st.success { color: #00d9ff; margin-top: 10px; font-weight: 600; }
+    .st.error { color: #ff4d4d; margin-top: 10px; font-weight: 600; }
+  </style>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-root="" data-page="contact">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <div class="wrap ph">
+      <p class="lab">CONTACT</p>
+      <h1>Let's create something different.</h1>
+      <p>Have a project, a creative idea or a collaboration in mind? I'd love to hear about it.</p>
+    </div>
+
+    <section class="sec" style="padding-top:0">
+      <div class="wrap ct">
+        <dl>
+          <div><dt>PHONE</dt><dd><a data-cfg="phone" href="tel:+905317306947">0531 730 69 47</a></dd></div>
+          <div><dt>EMAIL</dt><dd><a data-cfg="email" href="mailto:theabdoincar@gmail.com">theabdoincar@gmail.com</a></dd></div>
+          <div><dt>INSTAGRAM</dt><dd><a data-cfg="Instagram" href="#">Instagram</a></dd></div>
+          <div><dt>YOUTUBE</dt><dd><a data-cfg="YouTube" href="#">YouTube</a></dd></div>
+          <div><dt>BEHANCE</dt><dd><a data-cfg="Behance" href="#">Behance</a></dd></div>
+          <div><dt>OTHER</dt><dd><a data-cfg="Other" href="#">Other</a></dd></div>
+        </dl>
+
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="c1fa0a94-ca29-4f95-93ea-bc91e5825403">
+          <input type="hidden" name="subject" value="THEABDOINC Web Sitesinden Yeni Mesaj!">
+          <input type="hidden" name="from_name" value="THEABDOINC Website">
+
+          <div>
+            <label for="n">NAME</label>
+            <input id="n" name="name" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="e">EMAIL</label>
+            <input id="e" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="t">PROJECT TYPE</label>
+            <select id="t" name="project_type" required>
+              <option value="">Select…</option>
+              <option value="Automotive visual">Automotive visual</option>
+              <option value="3D visualization">3D visualization</option>
+              <option value="Video editing">Video editing</option>
+              <option value="Video production">Video production</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="m">MESSAGE</label>
+            <textarea id="m" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn" id="submitBtn" type="submit">SEND MESSAGE</button>
+          <p class="st" id="st" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script>
+    document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
+    document.addEventListener('touchmove', function (e) {
+      if (e.scale !== undefined && e.scale !== 1) { e.preventDefault(); }
+    }, { passive: false });
+
+    document.getElementById('contactForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const form = this;
+      const status = document.getElementById('st');
+      const btn = document.getElementById('submitBtn');
+
+      const formData = new FormData(form);
+      const accessKey = formData.get('access_key');
+
+      if (!accessKey || accessKey === 'BURAYA_WEB3FORMS_ACCESS_KEY_YAZ') {
+        status.className = 'st error';
+        status.textContent = 'Access key eksik! web3forms.com üzerinden key alıp koda ekleyin.';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'SENDING...';
+      status.className = 'st';
+      status.textContent = '';
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+        const data = await response.json();
+
+        if (data.success) {
+          status.className = 'st success';
+          status.textContent = 'Message sent successfully! I will get back to you soon.';
+          form.reset();
+        } else {
+          status.className = 'st error';
+          status.textContent = data.message || 'Error sending message.';
+        }
+      } catch (err) {
+        status.className = 'st error';
+        status.textContent = 'Connection error. Please email theabdoincar@gmail.com directly.';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'SEND MESSAGE';
+      }
+    });
+  </script>
+</body>
+</html>

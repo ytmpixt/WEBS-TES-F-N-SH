@@ -1,148 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="logo.png">
-<link rel="apple-touch-icon" href="logo.png">
-<meta name="theme-color" content="#0a0a0f">
-<title>THEABDOINC — Under maintenance</title>
-<meta name="description" content="THEABDOINC is under maintenance. Updates are rendering and the site will be back soon.">
-<meta property="og:title" content="THEABDOINC — Under maintenance">
-<meta property="og:description" content="Updates are rendering. Back soon.">
-<meta property="og:image" content="logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a0f;--panel:#101016;--line:rgba(255,255,255,.09);--text:#f5f5f7;--dim:#8b8b9a;--accent:#00d9ff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.6;min-height:100vh;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1180px;margin:0 auto;min-height:100vh;padding:2rem 1.5rem;display:grid;grid-template-rows:auto 1fr auto;gap:2rem}
-header{display:flex;align-items:center;gap:.75rem;font:700 1rem 'Space Grotesk',sans-serif;letter-spacing:.02em}
-header img{width:32px;height:32px;object-fit:contain}
-main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
-h1{font:700 clamp(2.6rem,6.2vw,5rem)/1.02 'Space Grotesk',sans-serif;letter-spacing:-.035em}
-.lead{margin-top:1.5rem;color:var(--dim);font-weight:300;font-size:1.12rem;max-width:34ch}
-.contact{margin-top:2.25rem;display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;font-weight:500}
-.contact a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px;transition:color .2s}
-.contact a:hover{color:var(--accent)}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-.render{border:1px solid var(--line);background:var(--panel);border-radius:6px;overflow:hidden}
-.render canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#050508}
-.status{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1.5rem;padding:.7rem 1rem;border-top:1px solid var(--line);font:500 .85rem 'Space Grotesk',sans-serif;color:var(--dim);font-variant-numeric:tabular-nums}
-.status b{color:var(--text);font-weight:500}
-.bar{height:2px;background:var(--line)}
-.bar i{display:block;height:100%;width:0;background:var(--accent)}
-footer{color:var(--dim);font-size:.8rem}
-@media(max-width:820px){main{grid-template-columns:1fr}.wrap{gap:1.5rem}}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header><img src="logo.png" alt="theabdoinc logo">theabdoinc</header>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>THEABDOINC — Abdullah Lababidi | 3D Artist, Digital Creator, Video Producer</title>
+  <meta name="description" content="THEABDOINC — Indie 3D artist and Blender specialist Abdullah Lababidi. Automotive CGI, digital art, 3D visualization and cinematic video production.">
+  <meta name="keywords" content="THEABDOINC, Theabdoinc, Abdullah Lababidi, Theabdoinc Portal, 3D artist, Blender artist, automotive CGI, environment art, motion design">
+  <meta name="author" content="THEABDOINC">
+  <meta name="theme-color" content="#08090B">
 
-  <main>
-    <section>
-      <h1>Under maintenance.</h1>
-      <p class="lead">We’re rendering a few updates. The site will be back soon, with new work.</p>
-      <p class="contact">
-        <a href="mailto:theabdoincar@gmail.com">theabdoincar@gmail.com</a>
-        <a href="https://wa.me/905317306947" target="_blank" rel="noopener">WhatsApp</a>
-      </p>
+  <link rel="icon" type="image/jpeg" href="assets/logo/theabdoinc%20logo.jpg">
+  <link rel="shortcut icon" type="image/jpeg" href="assets/logo/theabdoinc%20logo.jpg">
+  <link rel="apple-touch-icon" href="assets/logo/theabdoinc%20logo.jpg">
+
+  <meta property="og:title" content="THEABDOINC — Abdullah Lababidi | 3D Artist & Creative Producer">
+  <meta property="og:description" content="Blender 3D artist creating automotive CGI, environment art, and cinematic video productions.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo/theabdoinc%20logo.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THEABDOINC — Abdullah Lababidi | 3D Artist & Creative Producer">
+  <meta name="twitter:description" content="Blender 3D artist · Automotive CGI · Environment Art · Motion Design · THEABDOINC.">
+  <meta name="twitter:image" content="assets/logo/theabdoinc%20logo.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "THEABDOINC",
+    "alternateName": ["Theabdoinc", "THEABDOINC Studio", "Abdullah Lababidi"],
+    "logo": "assets/logo/theabdoinc%20logo.jpg",
+    "description": "THEABDOINC is an indie 3D art studio by Abdullah Lababidi specialized in Blender Cycles rendering, automotive CGI, and cinematic video production.",
+    "email": "theabdoincar@gmail.com",
+    "telephone": "+905317306947"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <style>
+    html, body {
+      touch-action: pan-x pan-y;
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+    img, video {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-root="" data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="hero">
+      <video autoplay muted loop playsinline preload="metadata" src="assets/renders/bmw00.mp4" aria-hidden="true"></video>
+      <div class="wrap">
+        <p class="lab" style="margin:0">INDEPENDENT DIGITAL ARTIST &amp; CREATIVE PRODUCER</p>
+        <h1 class="hl" aria-label="Capturing motion. Creating emotion.">
+          <span><i>Capturing</i></span>
+          <span><i>Motion.</i></span>
+          <span><i>Creating</i></span>
+          <span><i>Emotion.</i></span>
+        </h1>
+        <p>I'm Abdullah Lababidi, a 3D artist and visual creator passionate about automotive cinematography, digital art, 3D visualization and cinematic video production.</p>
+        <div class="btns">
+          <a class="btn p" href="portfolio.html">EXPLORE MY WORK</a>
+          <a class="btn" href="about.html">ABOUT ME</a>
+        </div>
+      </div>
     </section>
 
-    <section class="render" aria-label="Render in progress">
-      <canvas id="cv" width="480" height="270"></canvas>
-      <div class="bar"><i id="bar"></i></div>
-      <div class="status">
-        <span>Cycles <b id="smp">0 / 128</b> samples</span>
-        <span>Tile <b id="tile">0 / 0</b></span>
-        <span><b id="pct">0%</b> rendered</span>
+    <section class="sec">
+      <div class="wrap">
+        <div class="sh"><h2 class="rv">Selected work</h2></div>
+        <a class="row rv" href="pages/photo.html">
+          <div class="media"><img loading="lazy" src="assets/Photo/16024.png" alt="Front-facing BMW against an urban architectural background"></div>
+          <div>
+            <span class="n">01</span>
+            <h3>PHOTO</h3>
+            <p>Photographic and static visual work: automotive, landscape and atmosphere.</p>
+            <span class="go">EXPLORE PHOTO</span>
+          </div>
+        </a>
+        <a class="row rv" href="pages/viewport.html">
+          <div class="media"><video muted loop playsinline preload="metadata" src="assets/viewport/15089.mp4#t=1" aria-hidden="true"></video></div>
+          <div>
+            <span class="n">02</span>
+            <h3>VIEWPORT</h3>
+            <p>Behind-the-scenes 3D recordings that show how each visual is built.</p>
+            <span class="go">EXPLORE VIEWPORT</span>
+          </div>
+        </a>
+        <a class="row rv" href="pages/renders.html">
+          <div class="media"><video muted loop playsinline preload="metadata" src="assets/renders/bmw10.mp4#t=1" aria-hidden="true"></video></div>
+          <div>
+            <span class="n">03</span>
+            <h3>RENDERS</h3>
+            <p>Finished cinematic automotive work, 3D experiments and video productions.</p>
+            <span class="go">EXPLORE RENDERS</span>
+          </div>
+        </a>
       </div>
     </section>
   </main>
+  <div id="site-footer"></div>
 
-  <footer>© THEABDOINC</footer>
-</div>
-
-<script>
-(function(){
-  var W=480,H=270,T=30,SAMPLES=128;
-  var cv=document.getElementById('cv'),ctx=cv.getContext('2d');
-
-  // Clean "final" frame, drawn once offscreen: dusk sky, sun, floor, glossy sphere
-  var src=document.createElement('canvas');src.width=W;src.height=H;
-  var s=src.getContext('2d'),hz=H*.62;
-  var g=s.createLinearGradient(0,0,0,hz);
-  g.addColorStop(0,'#1a1040');g.addColorStop(.55,'#752fee');g.addColorStop(1,'#ff7a6b');
-  s.fillStyle=g;s.fillRect(0,0,W,hz);
-  var sun=s.createRadialGradient(W*.7,hz,2,W*.7,hz,70);
-  sun.addColorStop(0,'rgba(255,230,200,1)');sun.addColorStop(.25,'rgba(255,170,120,.6)');sun.addColorStop(1,'rgba(255,120,100,0)');
-  s.fillStyle=sun;s.fillRect(0,0,W,hz);
-  var fl=s.createLinearGradient(0,hz,0,H);
-  fl.addColorStop(0,'#1d1230');fl.addColorStop(1,'#06060a');
-  s.fillStyle=fl;s.fillRect(0,hz,W,H-hz);
-  // reflection of the sun on the floor
-  var rf=s.createRadialGradient(W*.7,hz,2,W*.7,hz,90);
-  rf.addColorStop(0,'rgba(255,150,110,.5)');rf.addColorStop(1,'rgba(255,150,110,0)');
-  s.save();s.beginPath();s.rect(0,hz,W,H-hz);s.clip();s.fillStyle=rf;s.fillRect(0,hz,W,H-hz);s.restore();
-  // sphere + its reflection
-  var cx=W*.38,cy=hz-6,r=62;
-  s.save();s.beginPath();s.rect(0,hz,W,H-hz);s.clip();s.globalAlpha=.28;s.scale(1,-1);s.translate(0,-2*hz);
-  var rs=s.createRadialGradient(cx-18,cy-24,4,cx,cy,r);
-  rs.addColorStop(0,'#bdf6ff');rs.addColorStop(.35,'#00d9ff');rs.addColorStop(1,'#04202b');
-  s.fillStyle=rs;s.beginPath();s.arc(cx,cy,r,0,7);s.fill();s.restore();
-  var sp=s.createRadialGradient(cx-20,cy-26,4,cx,cy,r);
-  sp.addColorStop(0,'#e8fcff');sp.addColorStop(.3,'#00d9ff');sp.addColorStop(.75,'#06404f');sp.addColorStop(1,'#020b10');
-  s.fillStyle=sp;s.beginPath();s.arc(cx,cy,r,0,7);s.fill();
-  var clean=s.getImageData(0,0,W,H);
-
-  // Tiles, rendered from the centre outward like Cycles
-  var cols=W/T,rows=H/T,tiles=[];
-  for(var y=0;y<rows;y++)for(var x=0;x<cols;x++)tiles.push({x:x*T,y:y*T,d:Math.hypot(x-(cols-1)/2,y-(rows-1)/2)});
-  tiles.sort(function(a,b){return a.d-b.d});
-  var N=tiles.length;
-  var elSmp=document.getElementById('smp'),elTile=document.getElementById('tile'),elPct=document.getElementById('pct'),elBar=document.getElementById('bar');
-
-  function drawTile(t,noise){
-    var img=ctx.createImageData(T,T),d=img.data,k=0;
-    for(var j=0;j<T;j++)for(var i=0;i<T;i++){
-      var p=((t.y+j)*W+(t.x+i))*4,n=(Math.random()-.5)*noise;
-      d[k++]=clean.data[p]+n;d[k++]=clean.data[p+1]+n;d[k++]=clean.data[p+2]+n;d[k++]=255;
-    }
-    ctx.putImageData(img,t.x,t.y);
-  }
-  function bracket(t){
-    ctx.strokeStyle='#00d9ff';ctx.lineWidth=1.5;ctx.strokeRect(t.x+.75,t.y+.75,T-1.5,T-1.5);
-  }
-  function ui(done,sm){
-    var pct=Math.round(done/N*100);
-    elSmp.textContent=sm+' / '+SAMPLES;
-    elTile.textContent=Math.min(done+1,N)+' / '+N;
-    elPct.textContent=pct+'%';
-    elBar.style.width=pct+'%';
-  }
-  function finishAll(){ctx.putImageData(clean,0,0);ui(N,SAMPLES);elTile.textContent=N+' / '+N}
-
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches){finishAll();return}
-
-  var idx=0,pass=0,passes=[140,70,28,0],samples=[8,32,64,128];
-  function reset(){ctx.fillStyle='#050508';ctx.fillRect(0,0,W,H);idx=0;pass=0;ui(0,0)}
-  function step(){
-    if(idx>=N){finishAll();setTimeout(function(){reset();step()},3200);return}
-    var t=tiles[idx];
-    // redraw previous tile clean (removes bracket), then the active one at the current noise level
-    if(idx>0&&pass===0)drawTile(tiles[idx-1],0);
-    drawTile(t,passes[pass]);
-    if(passes[pass]>0)bracket(t);
-    ui(idx,samples[pass]);
-    pass++;
-    if(pass>=passes.length){pass=0;idx++}
-    setTimeout(step,pass===0?45:55);
-  }
-  reset();step();
-})();
-</script>
+  <script>
+    document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
+    document.addEventListener('touchmove', function (e) {
+      if (e.scale !== undefined && e.scale !== 1) { e.preventDefault(); }
+    }, { passive: false });
+  </script>
 </body>
 </html>
